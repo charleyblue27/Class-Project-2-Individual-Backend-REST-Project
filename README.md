@@ -31,3 +31,10 @@ How to Test the API: Type in a search, post, delete, and get into Thunder client
 Challenges: A challenge was getting the controller integrated into my code because there were multiple parts that I mistyped or forgot to add. 
 
 Future Improvements: Future improvements would be to add a better website front so that it looks more like an actual website. 
+
+Method	Endpoint	        Description
+GET	    /api/movies       Get all movies
+GET	    /api/movies/:id	  Get one movie
+POST	  /api/movies	      Create a movie
+PATCH	  /api/movies/:id	  Update a movie
+DELETE	/api/movies/:id	  Delete a movie
