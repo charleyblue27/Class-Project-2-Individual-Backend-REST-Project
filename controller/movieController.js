@@ -34,5 +34,22 @@ function deleteMovie(req, res) {
     if (!deleted) return res.status(404).json({ error: "Movie not found" });
     return res.status(204).send();
 }
+
+function searchMovie(req, res) {
+    const title = req.query.title;
+
+    if (!title) {
+        return res.status(400).json({ error: "Movie title is required" });
+    }
+
+    const movie = Movie.searchMovieByTitle(title);
+
+    if (!movie || movie.length === 0) {
+        return res.status(404).json({ error: "Movie not found" });
+    }
+
+    return res.json(movie);
+}
+
 module.exports = { listMovie, addMovie, getMovie, 
-  updateMovie, deleteMovie};
+  updateMovie, deleteMovie, searchMovie};
