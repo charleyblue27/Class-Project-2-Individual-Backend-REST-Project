@@ -1,5 +1,8 @@
 # Class-Project-2-Individual-Backend-REST-Project
-# Charley Madlock
+
+Charley Madlock
+
+Github repository link: https://charleyblue27.github.io/Class-Project-2-Individual-Backend-REST-Project/
 
 Project Title: Movie Finder
 
@@ -13,7 +16,7 @@ Database Structure / Main Data Model: I have a route, model, and controller in m
 
 API Endpoints: The endpoints of the project are the user requests to either search, add, or delete a movie. That request gets sent to the Method where it searches the database for whatever the user requested. Then it brings either what they wanted back to them, or it sends an error that says it is not found or they're missing a field. 
 
-Instructions for Running the Project: Download the code to your computer so that it is on a local host. I do not know how to not make it on a local host. Then install express and install npm so that you get the node_modules and express works. The three sections I included were title, director, and year, so that is what you put into the body when you are posting a movie. It should look like: 
+Instructions for Running the Project: Download the code to your computer so that it is on a local host. I do not know how to not make it on a local host. Then install express and install npm so that you get the node_modules and express works. When you want to run your server, type into the terminal npm run dev. The three sections I included were title, director, and year, so that is what you put into the body when you are posting a movie. It should look like: 
 
 {
   "title": "The Little Mermaid",
