@@ -27,4 +27,10 @@ function deleteMovieById(id) {
     return result.changes > 0;
 }
 
-module.exports = {createMovie, getAllMovies, getMovieById, updateMovieById, deleteMovieById};
+function searchMovieByTitle(title) {
+    return db.prepare(`
+        SELECT * FROM movies WHERE title = ?
+    `).all(title);
+}
+
+module.exports = {createMovie, getAllMovies, getMovieById, updateMovieById, deleteMovieById, searchMovieByTitle};
