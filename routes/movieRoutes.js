@@ -5,6 +5,8 @@ const controller = require("../controller/movieController");
 router.route("/")
     .get(controller.listMovie)
     .post(controller.addMovie);
+
+router.get("/search", controller.searchMovie);
     
 router.route("/:id")
     .get(controller.getMovie)
